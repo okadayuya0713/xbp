@@ -1,27 +1,103 @@
 <!DOCTYPE html>
-<html lang="jp">
+<html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <title>XBP_HPsample</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101512">
+    <meta name="description" content="XBPのデザインとものづくりの記録。プロジェクトや学びの成果を紹介します。">
+    <title>XBP — Design &amp; Making</title>
     <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-    <logotohome>
-    <a href="./index.html"><img src="./images/0_XBlogo.png" alt=""></a>
-    </logotohome>
-    <h1>XBP</h1>
-        <h2>おかゆうのXBPポートフォリオ一覧</h2>
-        <!-- このようにするとコードとして認識されない。（メモができる）-->
-        <!--番号付きのリスト-->
-        <ol>
-            <li><a href="./de12/index.html">デザイン演習Ⅰ・Ⅱ</a></li>
-            <li><a href="./digi_fab/index.html">デジタルファブリケーション</a></li>
-        </ol>
+    <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="XBP ホーム">
+            <img src="./images/0_XBlogo.png" alt="">
+            <span>XBP</span>
+        </a>
+        <a class="header-link" href="#works">PROJECTS <span aria-hidden="true">↘</span></a>
+    </header>
 
-            
-        <br>
-        <br>
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> DESIGN · IDEAS · MAKING</p>
+                <h1 id="hero-title">おかゆうの<br><span>XBP<br>ポートフォリオ</span></h1>
+                <p class="hero-description">アイデアをかたちにする、XBPのプロジェクトポートフォリオ。</p>
+                <a class="round-link" href="#works">
+                    <span>プロジェクトを見る</span>
+                    <span class="round-link-icon" aria-hidden="true">↓</span>
+                </a>
+            </div>
 
+            <div class="hero-art" aria-label="XBPのロゴを中心にしたアニメーションビジュアル">
+                <div class="art-orbit orbit-one"></div>
+                <div class="art-orbit orbit-two"></div>
+                <div class="art-glow"></div>
+                <div class="art-label label-top">IDEAS IN MOTION <span>✳</span></div>
+                <div class="art-logo"><img src="./images/0_XBlogo.png" alt="XBP"></div>
+                <div class="art-tile tile-orange"><span>MAKE<br>IT REAL</span><i>↗</i></div>
+                <div class="art-tile tile-lime"><span>NEW<br>POINT OF VIEW</span><i>✳</i></div>
+                <div class="art-caption">EXPLORE<br>THE POSSIBLE</div>
+                <span class="art-spark spark-one">✳</span>
+                <span class="art-spark spark-two">+</span>
+            </div>
+            <div class="hero-index"><span>01</span> / 03</div>
+        </section>
 
+        <section class="works" id="works" aria-labelledby="works-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">SELECTED WORKS <span class="heading-line"></span></p>
+                    <h2 id="works-title">科目一覧</h2>
+                </div>
+                <p class="section-note">分野を越えて広がる、<br>アイデアとものづくり。</p>
+            </div>
+
+            <div class="project-grid">
+                <a class="project-card project-design" href="./de12/index.html">
+                    <div class="project-visual design-visual" aria-hidden="true">
+                        <span class="visual-word">FORM<br>FOLLOWS<br>IDEA<span class="visual-star">✳</span></span>
+                        <span class="visual-orb"></span>
+                        <span class="visual-ring"></span>
+                        <span class="visual-number">01</span>
+                    </div>
+                    <div class="project-info">
+                        <div>
+                            <p class="project-category">DESIGN / 01</p>
+                            <h3>デザイン演習Ⅰ・Ⅱ</h3>
+                        </div>
+                        <span class="project-arrow" aria-hidden="true">↗</span>
+                    </div>
+                </a>
+
+                <a class="project-card project-fab" href="./digi_fab/index.html">
+                    <div class="project-visual fab-visual" aria-hidden="true">
+                        <span class="fab-grid"></span>
+                        <span class="fab-shape shape-one"></span>
+                        <span class="fab-shape shape-two"></span>
+                        <span class="fab-shape shape-three"></span>
+                        <span class="visual-word">THINK<br>MAKE<br>REPEAT<span class="visual-star">+</span></span>
+                        <span class="visual-number">02</span>
+                    </div>
+                    <div class="project-info">
+                        <div>
+                            <p class="project-category">MAKING / 02</p>
+                            <h3>デジタルファブリケーション</h3>
+                        </div>
+                        <span class="project-arrow" aria-hidden="true">↗</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="./index.html">
+            <img src="./images/0_XBlogo.png" alt="">
+            <span>XBP</span>
+        </a>
+        <p>IDEAS MADE VISIBLE.</p>
+        <span class="copyright">© XBP PORTFOLIO</span>
+    </footer>
 </body>
 </html>
